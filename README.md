@@ -8,14 +8,14 @@
 > A portable [Agent Skills](https://agentskills.io/) workflow for evidence-gated, persistent quality missions and context-adaptive professional councils: inspect the real artifact, improve the authorized surface, and prove every material claim.
 
 <p align="center">
-  <a href="https://github.com/gvastethecreator/quality-obsessed/actions/workflows/validate.yml"><img alt="Validation status" src="https://shieldcn.dev/github/ci/gvastethecreator/quality-obsessed.svg?workflow=validate&branch=main&variant=secondary&size=xs" /></a>
-  <a href="https://gvastethecreator.github.io/quality-obsessed/"><img alt="Project site" src="https://shieldcn.dev/badge/site-pages-166534.svg?logo=githubpages&variant=branded&size=xs" /></a>
+  <a href="https://github.com/gvastethecreator/quality-obsessed-skill/actions/workflows/validate.yml"><img alt="Validation status" src="https://shieldcn.dev/github/ci/gvastethecreator/quality-obsessed-skill.svg?workflow=validate&branch=main&variant=secondary&size=xs" /></a>
+  <a href="https://gvastethecreator.github.io/quality-obsessed-skill/"><img alt="Project site" src="https://shieldcn.dev/badge/site-pages-166534.svg?logo=githubpages&variant=branded&size=xs" /></a>
   <a href="https://agentskills.io/"><img alt="Agent Skills compatible" src="https://shieldcn.dev/badge/Agent+Skills-compatible-111111.svg?variant=secondary&size=xs" /></a>
-  <a href="https://github.com/gvastethecreator/quality-obsessed/stargazers"><img alt="GitHub stars" src="https://shieldcn.dev/github/stars/gvastethecreator/quality-obsessed.svg?variant=secondary&size=xs" /></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://shieldcn.dev/github/license/gvastethecreator/quality-obsessed.svg?variant=secondary&size=xs" /></a>
+  <a href="https://github.com/gvastethecreator/quality-obsessed-skill/stargazers"><img alt="GitHub stars" src="https://shieldcn.dev/github/stars/gvastethecreator/quality-obsessed-skill.svg?variant=secondary&size=xs" /></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://shieldcn.dev/github/license/gvastethecreator/quality-obsessed-skill.svg?variant=secondary&size=xs" /></a>
 </p>
 
-[Project site](https://gvastethecreator.github.io/quality-obsessed/) · [Install](#install) · [Quality contract](#contract) · [Contributing](CONTRIBUTING.md)
+[Project site](https://gvastethecreator.github.io/quality-obsessed-skill/) · [Install](#install) · [Quality contract](#contract) · [Contributing](CONTRIBUTING.md)
 
 The runtime contract is model- and harness-agnostic. It works in any environment that can load or include the Agent Skills Markdown contract. Product-specific metadata is additive and never controls quality decisions.
 
@@ -34,7 +34,7 @@ Do not activate it implicitly for routine fixes, ordinary reviews, explanations,
 The Skills CLI can install the package for supported agents and lets you choose the target host and scope when needed:
 
 ```powershell
-npx skills@1.5.15 add gvastethecreator/quality-obsessed
+npx skills@1.5.15 add gvastethecreator/quality-obsessed-skill
 ```
 
 For manual project installation, copy or link `SKILLS/quality-obsessed` to the host's skill directory:

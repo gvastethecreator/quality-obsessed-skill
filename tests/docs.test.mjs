@@ -18,7 +18,8 @@ test("README documents portable Agent Skills usage across supported hosts", asyn
     ".opencode/skills",
     "pnpm run check",
     "pnpm run smoke:discovery",
-    "npx skills@1.5.15 add",
+    "npx skills@1.5.15 add gvastethecreator/quality-obsessed-skill",
+    "https://gvastethecreator.github.io/quality-obsessed-skill/",
     "compare-skill-copy.mjs",
     "task_state: `completed | blocked`",
     "artifact_verdict: `win | tie | loss | not-assessed`",
@@ -29,6 +30,33 @@ test("README documents portable Agent Skills usage across supported hosts", asyn
   }
   assert.doesNotMatch(readme, /~\/\.codex\/skills/);
   assert.match(readme, /clean relocation sandbox/i);
+  assert.doesNotMatch(
+    readme,
+    /gvastethecreator\/quality-obsessed(?!-skill)|gvastethecreator\.github\.io\/quality-obsessed(?!-skill)/,
+  );
+});
+
+test("public GitHub and Pages URLs use the renamed repository", async () => {
+  const [readme, security, site] = await Promise.all([
+    readFile(path.join(repoRoot, "README.md"), "utf8"),
+    readFile(path.join(repoRoot, "SECURITY.md"), "utf8"),
+    readFile(path.join(repoRoot, "docs", "index.html"), "utf8"),
+  ]);
+  const publicDocs = [readme, security, site].join("\n");
+
+  assert.match(
+    security,
+    /https:\/\/github\.com\/gvastethecreator\/quality-obsessed-skill\/security\/advisories\/new/,
+  );
+  assert.match(site, /npx skills@1\.5\.15 add gvastethecreator\/quality-obsessed-skill/);
+  assert.match(
+    site,
+    /https:\/\/github\.com\/gvastethecreator\/quality-obsessed-skill\/tree\/main\/SKILLS\/quality-obsessed/,
+  );
+  assert.doesNotMatch(
+    publicDocs,
+    /gvastethecreator\/quality-obsessed(?!-skill)|gvastethecreator\.github\.io\/quality-obsessed(?!-skill)/,
+  );
 });
 
 test("all repository Markdown links resolve locally", async () => {
