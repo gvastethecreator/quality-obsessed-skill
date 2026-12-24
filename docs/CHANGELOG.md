@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — repository rename
+
+- Point public GitHub, Pages, badge, advisory, and Skills CLI install references at `gvastethecreator/quality-obsessed-skill`.
+- Keep the installed skill name and folder `quality-obsessed`.
+
 ## 2026-08-23 — completion honesty
 
 - Keep applicable gates visible when unmet; pending evidence cannot pass.
