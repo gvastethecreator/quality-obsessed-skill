@@ -1,4 +1,4 @@
 interface:
   display_name: "Quality Obsessed"
-  short_description: "Quality missions with context-adaptive councils"
-  default_prompt: "Use $quality-obsessed to improve this artifact against a real baseline. Apply evidence-gated loops and Creative Search when direction risk warrants it. Use capability-based orchestration only when it adds quality or independence. Execute directly when the current context can pass the gates. Require every route to pass the same evidence gates."
+  short_description: "Polish finished work without losing working paths"
+  default_prompt: "Use $quality-obsessed to polish this through real use. Keep the original as the base and show what each change improves."

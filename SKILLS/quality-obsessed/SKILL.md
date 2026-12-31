@@ -1,95 +1,17 @@
 ---
 name: quality-obsessed
-description: "Evidence-gated quality missions, baseline comparison, quality councils and sustained improvement. Skip routine fixes, ordinary reviews and status checks."
+description: "Polish finished work through real use, one improvement at a time. Use on a working interface, tool or document when the user wants a better result. Skip new designs, reviews, sign-off and specified fixes."
 license: MIT
 ---
 
 # Quality Obsessed
 
-Obsession = better artifact + proof. Inspect real output, name the highest-value weakness, improve the authorized surface, verify the delta. Process, reviewer count, and loop count never substitute.
+Keep the original as the base. Before editing, finish a real task and change one decision on the way back. Save the inputs and outcomes to replay, including less obvious entry points, recovery, retained state and any machine consumers.
 
-## Operating contract
+**Find the round trip.** At the moment of choice, what must someone leave to look up, reopen to change or reconstruct from memory? Count that work through the next use of the result. Pick the most expensive recurring detour.
 
-Read [Protocol](references/protocol.md) before acting. Mode from the user's verb and permissions. Explicit user boundaries outrank ambition, persistence, adjacent findings, and reviewer suggestions; this skill grants no extra authority.
+**Remove the trip.** Put the missing evidence beside the choice, just enough to tell the alternatives apart. Let someone correct the result where they notice the problem, with the original detailed route still available. Respect the boundary of a read-only tool or document. If it reports a difference, show enough of the actual difference to decide what to do safely.
 
-Before broad work, record a compact contract in the conversation or existing task record; no new file is required:
+**Earn each edit.** Change one thing. Replay the protected paths first. Then repeat the original task and its correction. Count the whole trip again. If a step just moved, information disappeared or a route broke, repair or drop your edit. Stop when the remaining changes are matters of taste.
 
-```text
-Artifact and user outcome:
-Purpose and enabling outcome:
-Mission mode:
-In scope / out of scope:
-Baseline or acceptance target:
-Applicable gates and safe proof surfaces:
-Stop condition:
-```
-
-Baseline: actual snapshot, prior output, fixture, specification, or user-approved reference. Greenfield: acceptance criteria; mark comparison `not-assessed`; never invent a competent default.
-
-Apply Protocol throughout: reuse settled context unless evidence conflicts; act once minimum facts known; continue safe work around a blocked lane; audit milestone claims against current or revision-matched durable evidence.
-
-## Core loop
-
-1. **Inspect.** Render, run, read, or exercise the real artifact on a safe authorized surface; cross-check output and source when both exist.
-2. **Locate.** Name one weakness, user harm, severity, and likely source; prefer the highest-leverage in-scope item.
-3. **Act according to mode.** Change the smallest systemic cause in change, recovery, or goal. Diagnose/audit: evidence and recommendations only; no target mutation unless the user separately authorized an output artifact.
-4. **Prove.** Capture evidence matching the claim: test output, screenshot, benchmark, rendered document, source pointer, or measured diff. Static inspection proves only static claims.
-5. **Judge.** Record Protocol's loop verdict. Mixed → repair; two consecutive flat/worse → direction reset.
-6. **Continue or stop.** Continue while material in-scope risk remains and the next action has a credible proof path. Freeze accepted scope after discovery; defer unrelated findings unless they invalidate the result.
-7. **Close.** Run applicable structural self-check; finish promised safe in-scope work; end only when the requested deliverable is done or explicitly blocked.
-
-Comments, docs, renames, refactors: count only when they improve the mission artifact or contract and proof observes it — not by file type.
-
-## Evidence and routing
-
-Read [Evidence](references/evidence.md) for the gate manifest. Every selected gate: `required`, `conditional`, or `N/A` with a reason. Missing or pending evidence leaves an applicable gate `blocked`; `N/A` means the gate does not apply. Missing runtime/visual capability → verification limited; never silently green.
-
-Normal missions load Protocol, Evidence, and one domain profile:
-
-- [Code profile](references/code-profile.md) — code, bugs, architecture, automation, performance, security boundaries
-- [Visual profile](references/visual-profile.md) — UI, product, prototype, game, image, interaction work
-- [Docs and data profile](references/docs-data-profile.md) — documentation, specs, reports, analysis, datasets, read-only audits
-
-Load extra branches only when the mission requires them:
-
-- [Scope and autonomy](references/scope-and-autonomy.md) — adjacent work, research, wayfinding, dirty trees, broad migrations, boundary decisions
-- [Persistence](references/persistence.md) — explicit deep work; substantial, broad, or quality-sensitive work without a user limit; resumable multi-slice work; goal-like missions
-- [Recovery](references/recovery.md) — user rejection, baseline loss, bland output, failed direction
-- [Pressure](references/pressure.md) — pre-final adversarial autopsy for broad, quality-sensitive, recovery, or review work; context-adaptive Council with 2-4 non-overlapping lenses; independent review; standout direction; grilling; simplification
-- [Creative Search](references/creative-search.md) — explicitly creative, standout, greenfield, or direction-risk work: compare three materially different directions before committing; skip routine fixes and conformance
-- [Orchestration](references/orchestration.md) — another execution context, bounded delegation, queued work, or independent review. Skip ordinary local plans
-- [Host capability mapping](references/host-capabilities.md) — harness uses different names or lacks execution, visual, delegation, research, review, or durable-run capabilities
-- [Examples](references/examples.md) — mode, evidence claim, or final record remains ambiguous
-
-Use the smallest relevant stack. A domain or proof skill counts only if it changes the artifact, decision, or evidence.
-
-Creative Search: load the reference before choosing a direction; it owns the comparison, selection and audience-read contract.
-
-## Persistence and pressure
-
-Read Persistence for explicit deep missions and substantial, broad, or quality-sensitive missions that need sustained work. With no budget, time limit, or loop count, continue until acceptance and meaningful in-scope risks are resolved. There is no mandatory loop floor; use a checkpoint verdict at meaningful boundaries. Never invent weaknesses or fragment a change to pad a count.
-
-Substantial/high-risk: one fresh reviewer when authorized, available, and independence can change a decision. Reconcile findings; reviewer volume is not proof.
-
-Orchestration: execute directly when capable; delegate only within authorization for a material benefit. The reference owns handoff, review and evidence reuse. Select uncovered checks at the integration boundary or final batch.
-
-Before final status for broad, quality-sensitive, recovery, review/audit, or explicitly obsessive work, run Pressure's fresh adversarial autopsy on the real artifact. Required even without independent review; grants no mutation authority in diagnose/audit.
-
-Before every final status, run Protocol's turn-exit check. For code changes, also run the Code profile's structural self-check.
-
-## Final record
-
-Report the three canonical axes from Protocol separately:
-
-```text
-Task state:
-Artifact verdict:
-Verification state:
-Evidence:
-Deferred or blocked gates:
-Next highest-leverage move, if any:
-```
-
-When Pressure applied, add whether independent review was used or omitted and why; never imply a reviewer existed when it did not.
-
-Never convert effort, confidence, or process into an artifact verdict. If evidence is missing, name the unverified claim.
+Show the same case before and after, what survived and what you couldn't test. Call a tie a tie.

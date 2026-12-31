@@ -29,6 +29,7 @@ test("README documents portable Agent Skills usage across supported hosts", asyn
   }
   assert.doesNotMatch(readme, /~\/\.codex\/skills/);
   assert.match(readme, /clean relocation sandbox/i);
+  assert.match(readme, /add gvastethecreator\/quality-obsessed-skill$/m);
 });
 
 test("all repository Markdown links resolve locally", async () => {
@@ -53,7 +54,7 @@ test("all repository Markdown links resolve locally", async () => {
   }
 });
 
-test("public guidance preserves substantial unbounded persistence without conflating goals", async () => {
+test("polish ends on observable user value without a loop quota", async () => {
   const readme = await readFile(path.join(repoRoot, "README.md"), "utf8");
   const skill = await readFile(
     path.join(repoRoot, "SKILLS", "quality-obsessed", "SKILL.md"),
@@ -80,22 +81,22 @@ test("public guidance preserves substantial unbounded persistence without confla
     "utf8",
   );
 
-  assert.match(readme, /substantial, broad, or quality-sensitive/i);
-  assert.doesNotMatch(readme, /deep persistence activates only/i);
-  assert.match(skill, /substantial, broad, or quality-sensitive/i);
-  assert.match(skill, /no budget, time limit, or loop count/i);
+  assert.match(readme, /no demonstrable friction left/i);
+  assert.doesNotMatch(readme, /requires a review panel/i);
+  assert.match(skill, /remaining changes are matters of taste/i);
+  assert.match(skill, /Change one thing/i);
   assert.match(examples, /substantial unbounded mission/i);
   assert.match(examples, /does not require a durable goal/i);
-  assert.match(readme, /No mandatory loop floor/i);
-  assert.match(skill, /checkpoint verdict/i);
-  assert.match(skill, /There is no mandatory loop floor/i);
+  assert.match(readme, /one costly interruption at a time/i);
+  assert.match(skill, /what you couldn't test/i);
+  assert.match(skill, /Call a tie a tie/i);
   assert.match(persistence, /minimum_valid_loops: 0/);
   assert.match(persistence, /Stop when the accepted outcome and applicable evidence are complete/i);
   assert.doesNotMatch(persistence, /Do not stop before Loop 10/i);
   assert.doesNotMatch(readme, /30 valid loops|Loop 30/i);
 });
 
-test("public guidance documents model- and harness-agnostic orchestration", async () => {
+test("the entry stands alone while the previous routing contract remains portable", async () => {
   const [readme, skill, orchestration, metadata] = await Promise.all([
     readFile(path.join(repoRoot, "README.md"), "utf8"),
     readFile(
@@ -124,10 +125,10 @@ test("public guidance documents model- and harness-agnostic orchestration", asyn
     ),
   ]);
 
-  assert.match(skill, /\[Orchestration\]\(references\/orchestration\.md\)/);
-  assert.match(skill, /skip ordinary local plans/i);
+  assert.doesNotMatch(skill, /references\//i);
+  assert.match(skill, /Skip new designs, reviews, sign-off and specified fixes/i);
   assert.match(orchestration, /local multi-step plan alone does not require it/i);
-  assert.match(readme, /model- and harness-agnostic/i);
+  assert.match(readme, /requires no other skill, script or review panel/i);
   assert.match(orchestration, /routing_policy: capability-and-evidence-adaptive/);
   assert.match(orchestration, /delegation_policy: optional-when-value-exceeds-handoff/);
   assert.match(orchestration, /orchestrator_authority: direct-execution-or-capability-route/);
@@ -151,14 +152,14 @@ test("public guidance documents model- and harness-agnostic orchestration", asyn
   assert.match(orchestration, /full_verification_suite: risk-selected-checks-once-per-final-batch/);
   assert.match(orchestration, /parent_reverify: reuse-matching-evidence-rerun-on-drift-or-gap/);
   assert.match(orchestration, /verification_hierarchy: leaf-evidence-parent-reconciliation-scoped-integration/);
-  assert.match(metadata, /capability-based orchestration/i);
+  assert.match(metadata, /polish this through real use/i);
   assert.doesNotMatch(
     [skill, orchestration].join("\n"),
     /^(?:low_risk|detailed_execution|important_judgment)_(?:model|reasoning)\s*:/im,
   );
 });
 
-test("public guidance documents the Creative Search contract", async () => {
+test("the current scope excludes new designs and the prior creative contract stays intact", async () => {
   const [skill, creative] = await Promise.all([
     readFile(
       path.join(repoRoot, "SKILLS", "quality-obsessed", "SKILL.md"),
@@ -176,7 +177,7 @@ test("public guidance documents the Creative Search contract", async () => {
     ),
   ]);
 
-  assert.match(skill, /Creative Search: load the reference/i);
+  assert.match(skill, /Skip new designs/i);
   for (const contract of [
     "creative_search: diverge-prototype-compare-commit",
     "creative_trigger: explicit-creative-standout-greenfield-or-direction-risk",
@@ -194,7 +195,7 @@ test("public guidance documents the Creative Search contract", async () => {
   }
 });
 
-test("public prose preserves three-direction search and risk-based batch gates", async () => {
+test("public guidance separates incremental polish from the previous batch contract", async () => {
   const [readme, skill, examples] = await Promise.all([
     readFile(path.join(repoRoot, "README.md"), "utf8"),
     readFile(
@@ -219,17 +220,17 @@ test("public prose preserves three-direction search and risk-based batch gates",
     /\b(?:one|single|a\s+single)\s+(?:better|superior)\s+direction\b/i,
   );
   assert.doesNotMatch(publicProse, /model label as quality proof/i);
-  for (const source of [readme, skill, examples]) {
-    assert.match(source, /integration boundary or final batch/i);
-  }
-  assert.match(readme, /delegation is optional/i);
-  assert.match(readme, /orchestrator may execute directly/i);
-  assert.match(readme, /Judge every return against the same gates/i);
-  assert.match(readme, /independent review when it can change acceptance/i);
+  assert.match(examples, /integration boundary or final batch/i);
+  assert.match(skill, /Replay the protected paths first/i);
+  assert.match(readme, /what remains unverified/i);
+  assert.match(readme, /entry does not load them/i);
+  assert.match(readme, /contains the entire workflow/i);
+  assert.match(readme, /Replay the protected paths first/i);
+  assert.match(readme, /compare the same case/i);
   assert.doesNotMatch(publicProse, /fixed model sequence/i);
 });
 
-test("public discovery and examples explain the context-adaptive Council", async () => {
+test("discovery targets working artifacts and leaves panels in the previous examples", async () => {
   const readme = await readFile(path.join(repoRoot, "README.md"), "utf8");
   const skill = await readFile(
     path.join(repoRoot, "SKILLS", "quality-obsessed", "SKILL.md"),
@@ -244,14 +245,14 @@ test("public discovery and examples explain the context-adaptive Council", async
     "utf8",
   );
 
-  assert.match(skill, /^description:.*quality councils/im);
-  assert.match(skill, /2-4 non-overlapping lenses/i);
-  assert.match(readme, /context-adaptive Council/i);
-  assert.match(readme, /Professional VFX Artist \/ Technical Director/i);
-  assert.match(readme, /Professional Mastering Engineer/i);
+  assert.match(skill, /^description:.*Polish finished work through real use/im);
+  assert.match(skill, /change one decision on the way back/i);
+  assert.match(readme, /working product, command or document/i);
+  assert.match(readme, /handle a rejection and switch to Sunday/i);
+  assert.match(readme, /keeping both outcomes available/i);
   assert.match(examples, /Professional VFX Artist \/ Technical Director/i);
   assert.match(examples, /internal self-review, not independent review/i);
-  assert.match(metadata, /context-adaptive councils/i);
+  assert.match(metadata, /without losing working paths/i);
 });
 
 test("evidence matrix defines the mandatory adversarial autopsy gate", async () => {
@@ -268,7 +269,7 @@ test("evidence matrix defines the mandatory adversarial autopsy gate", async () 
 
   const row = evidence
     .split(/\r?\n/)
-    .find((line) => line.startsWith("| Adversarial autopsy |"));
+    .find((line) => /^\|\s*Adversarial autopsy\s*\|/.test(line));
   assert.ok(row, "missing Adversarial autopsy gate row");
   for (const term of ["location", "harm", "cause", "cut/fix", "proof", "severity"]) {
     assert.match(row, new RegExp(term, "i"));
@@ -285,7 +286,7 @@ test("evidence matrix defines the mandatory adversarial autopsy gate", async () 
   }
 });
 
-test("public guidance documents action-ready execution discipline", async () => {
+test("before and after comparisons protect working paths", async () => {
   const [readme, skill, protocol, codeProfile] = await Promise.all([
     readFile(path.join(repoRoot, "README.md"), "utf8"),
     readFile(
@@ -314,11 +315,11 @@ test("public guidance documents action-ready execution discipline", async () => 
     ),
   ]);
 
-  assert.match(readme, /## Execution discipline/);
-  assert.match(skill, /Purpose and enabling outcome:/);
-  assert.match(skill, /reuse settled context/i);
-  assert.match(skill, /continue safe work around a blocked lane/i);
-  assert.match(skill, /requested deliverable is done or explicitly blocked/i);
+  assert.match(readme, /## How it works/);
+  assert.match(skill, /original as the base/);
+  assert.match(skill, /less obvious entry points, recovery, retained state and any machine consumers/i);
+  assert.match(skill, /repair or drop your edit/i);
+  assert.match(skill, /Count the whole trip again/i);
   assert.match(protocol, /milestone_provenance: current-run-or-durable-evidence-ledger/);
   assert.match(
     protocol,

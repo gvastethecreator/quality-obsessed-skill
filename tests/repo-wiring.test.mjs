@@ -20,7 +20,7 @@ test("repository wiring exposes one complete validation command", async () => {
     packageJson.scripts["smoke:discovery"],
     /smoke-skills-cli\.mjs/,
   );
-  assert.equal(packageJson.devDependencies.yaml, "2.9.0");
+  assert.equal(packageJson.devDependencies.yaml, "2.9.1");
 });
 
 test("CI runs the complete check in one Linux job", async () => {
