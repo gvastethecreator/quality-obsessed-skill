@@ -1,5 +1,7 @@
 # Quality Obsessed
 
+[Project site](https://quality-obsessed.gvaste.dev/) · [Español](https://quality-obsessed.gvaste.dev/es/)
+
 Polish finished work without losing what people already rely on. The [Agent Skills](https://agentskills.io/) entry works on its own. Start with a working product, command or document and a task someone actually needs to finish.
 
 > Polish the booking demo before launch. Show me what got better.

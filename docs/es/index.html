@@ -1,128 +1,24 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#101410" />
-    <title>Quality Obsessed — Primero, las pruebas</title>
-<script>
-(() => {
-  const root = "/quality-obsessed-skill/";
-  const key = "language:" + root;
-  let saved;
-  try { saved = localStorage.getItem(key); } catch {}
-  const preferred = saved || (navigator.languages || [navigator.language])
-    .map(tag => tag.split("-")[0].toLowerCase())
-    .find(lang => lang === "en" || lang === "es");
-  const robot = navigator.webdriver || /bot|crawler|spider|slurp|bingpreview|facebookexternalhit|lighthouse|google|yandex/i.test(navigator.userAgent);
-  if (!robot && new URLSearchParams(location.search).get("lang") !== "en" && location.pathname === root && preferred === "es") {
-    location.replace(root + "es/" + location.search + location.hash);
-  }
-  document.addEventListener("click", event => {
-    const link = event.target.closest("a[data-language]");
-    if (!link) return;
-    const target = new URL(link.href);
-    target.search = location.search;
-    target.hash = location.hash;
-    target.searchParams.delete("lang");
-    try { localStorage.setItem(key, link.dataset.language); }
-    catch { target.searchParams.set("lang", link.dataset.language); }
-    link.href = target.href;
-  });
-})();
-</script>
-<meta name="description" content="Quality Obsessed guía a tu agente para que revise el resultado, lo mejore y demuestre cada afirmación con pruebas.">
-<link rel="canonical" href="https://gvastethecreator.github.io/quality-obsessed-skill/es/">
-<link rel="alternate" hreflang="en" href="https://gvastethecreator.github.io/quality-obsessed-skill/">
-<link rel="alternate" hreflang="es" href="https://gvastethecreator.github.io/quality-obsessed-skill/es/">
-<link rel="alternate" hreflang="x-default" href="https://gvastethecreator.github.io/quality-obsessed-skill/">
-<meta property="og:title" content="Quality Obsessed — Primero, las pruebas">
-<meta property="og:description" content="Quality Obsessed guía a tu agente para que revise el resultado, lo mejore y demuestre cada afirmación con pruebas.">
-<meta property="og:image" content="https://gvastethecreator.github.io/quality-obsessed-skill/es/og.jpg">
-<meta property="og:image:alt" content="Quality Obsessed. Primero, las pruebas. Ejemplo de una evaluación de calidad.">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:url" content="https://gvastethecreator.github.io/quality-obsessed-skill/es/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quality Obsessed</title>
+<meta name="description" content="Un skill para tu agente de código. Usa algo que ya funciona, saca los pasos que estorban y comprueba que lo demás siga andando.">
+<meta http-equiv="refresh" content="0; url=https://quality-obsessed.gvaste.dev/es/">
+<link rel="canonical" href="https://quality-obsessed.gvaste.dev/es/">
+<link rel="alternate" hreflang="en" href="https://quality-obsessed.gvaste.dev/">
+<link rel="alternate" hreflang="es" href="https://quality-obsessed.gvaste.dev/es/">
+<link rel="alternate" hreflang="x-default" href="https://quality-obsessed.gvaste.dev/">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="es_AR">
-<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Quality Obsessed: el mismo cambio, en menos clics">
+<meta property="og:description" content="Un skill para tu agente de código. Usa algo que ya funciona, saca los pasos que estorban y comprueba que lo demás siga andando.">
+<meta property="og:url" content="https://quality-obsessed.gvaste.dev/es/">
+<meta property="og:image" content="https://quality-obsessed.gvaste.dev/es/quality-obsessed.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Quality Obsessed — Primero, las pruebas">
-<meta name="twitter:description" content="Quality Obsessed guía a tu agente para que revise el resultado, lo mejore y demuestre cada afirmación con pruebas.">
-<meta name="twitter:image" content="https://gvastethecreator.github.io/quality-obsessed-skill/es/og.jpg">
-<meta name="twitter:image:alt" content="Quality Obsessed. Primero, las pruebas. Ejemplo de una evaluación de calidad.">
-    <link rel="stylesheet" href="../styles.css" />
-  <style>
-.languages { display:flex; align-items:center; flex:none; font:12px/1 Arial,sans-serif; letter-spacing:normal; }
-.languages a { display:grid; place-items:center; min-width:32px; min-height:44px; font:inherit; color:inherit; opacity:.7; text-decoration:none; }
-.languages a:is([aria-current],:hover,:focus-visible) { opacity:1; text-decoration:underline; text-underline-offset:4px; }
-html:lang(es) h1{line-height:.96} @media(max-width:640px){.site-header{gap:8px} .hero h1{font-size:16vw} .verdict-card dl div{flex-wrap:wrap}}
-</style>
-<link rel="icon" href="data:,">
+<style>body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; background: #111; color: #ddd; font: 18px/1.5 system-ui, sans-serif; } a { color: #fff; }</style>
 </head>
-  <body>
-    <header class="site-header">
-      <a class="mark" href="#top" aria-label="Inicio de Quality Obsessed"><span aria-hidden="true">QO</span> Quality Obsessed</a>
-      <nav aria-label="Navegación principal">
-        <a href="#contract">Criterios</a>
-        <a href="#install">Instalación</a>
-        <a href="https://github.com/gvastethecreator/quality-obsessed">GitHub</a>
-      </nav>
-    <div class="languages" role="navigation" aria-label="Idioma">
-  <a href="/quality-obsessed-skill/" data-language="en" lang="en" hreflang="en">EN</a> /
-  <a href="/quality-obsessed-skill/es/" data-language="es" lang="es" hreflang="es" aria-current="page">ES</a>
-</div>
-</header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div>
-          <p class="eyebrow">Un método que podés usar con distintos agentes</p>
-          <h1 id="hero-title">Primero, las pruebas.</h1>
-          <p class="lede">El agente revisa el resultado real, mejora lo que le autorizaste a cambiar y demuestra cada afirmación importante.</p>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/gvastethecreator/quality-obsessed#install">Instalá la skill</a>
-            <a class="button" href="https://github.com/gvastethecreator/quality-obsessed/tree/main/SKILLS/quality-obsessed">Leé los criterios</a>
-          </div>
-        </div>
-        <aside class="verdict-card" aria-label="Ejemplo de evaluación de calidad">
-          <p class="stamp">ESTADO ACTUAL</p>
-          <strong>LISTO</strong>
-          <dl>
-            <div><dt>Resultado</dt><dd>Mejoró</dd></div>
-            <div><dt>Pruebas</dt><dd>Verificado</dd></div>
-            <div><dt>Pendientes</dt><dd>Identificados</dd></div>
-          </dl>
-        </aside>
-      </section>
-
-      <section class="contract" id="contract" aria-labelledby="contract-title">
-        <div class="section-intro">
-          <p class="eyebrow">Tres preguntas concretas</p>
-          <h2 id="contract-title">Terminar es una cosa. Hacerlo bien y demostrarlo son otras dos.</h2>
-        </div>
-        <div class="axis-grid">
-          <article><span>01</span><h3>Estado de la tarea</h3><p>¿Se terminó el trabajo o hay algo externo que de verdad impide avanzar?</p><code>completed | blocked</code></article>
-          <article><span>02</span><h3>Evaluación del resultado</h3><p>¿El resultado supera la versión anterior o cumple el objetivo acordado?</p><code>win | tie | loss</code></article>
-          <article><span>03</span><h3>Verificación</h3><p>¿Qué se pudo comprobar, qué tiene límites y qué sigue sin pruebas?</p><code>verified | limited</code></article>
-        </div>
-      </section>
-
-      <section class="install" id="install" aria-labelledby="install-title">
-        <div>
-          <p class="eyebrow">Codex · Claude Code · OpenCode · otros entornos</p>
-          <h2 id="install-title">Un paquete que reconocen distintos agentes. Cinco modos de trabajo.</h2>
-        </div>
-        <pre><code>npx skills@1.5.15 add gvastethecreator/quality-obsessed</code></pre>
-        <p class="mode-note">Cambio · Diagnóstico · Auditoría · Recuperación · Objetivo</p>
-        <a href="https://github.com/gvastethecreator/quality-obsessed#install">Abrí la guía de instalación →</a>
-      </section>
-    </main>
-
-    <footer>
-      <p>Licencia MIT · a cargo de <a href="https://github.com/gvastethecreator">gvastethecreator</a></p>
-      <p><a href="https://github.com/sponsors/gvastethecreator">GitHub Sponsors</a> · <a href="https://ko-fi.com/gvaste">Ko-fi</a></p>
-    </footer>
-  </body>
+<body>
+<p>Quality Obsessed ahora está en <a href="https://quality-obsessed.gvaste.dev/es/">quality-obsessed.gvaste.dev/es</a></p>
+</body>
 </html>

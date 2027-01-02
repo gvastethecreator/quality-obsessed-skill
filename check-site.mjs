@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 const read = file => readFileSync(new URL("./docs/" + file, import.meta.url), "utf8");
 const en = read("index.html");
 const es = read("es/index.html");
-const root = en.match(/rel="canonical" href="([^"]+)"/)[1];
+const root = "https://quality-obsessed.gvaste.dev/";
 for (const [lang, html, url] of [["en", en, root], ["es", es, root + "es/"]]) {
   for (const token of [
     '<html lang="' + lang + '"',
@@ -14,7 +14,8 @@ for (const [lang, html, url] of [["en", en, root], ["es", es, root + "es/"]]) {
     'hreflang="en" href="' + root + '"',
     'hreflang="es" href="' + root + 'es/"',
     'hreflang="x-default" href="' + root + '"',
-    'data-language="en"', 'data-language="es"',
+    'http-equiv="refresh" content="0; url=' + url + '"',
+    '<a href="' + url + '">',
   ]) assert.ok(html.includes(token), lang + " missing " + token);
   assert.match(html, /name="description" content="[^"]+"/);
 }
